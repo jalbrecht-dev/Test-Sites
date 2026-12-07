@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="100px"
+    height="100px"
+    viewBox="-150 -150 300 300">
+    <defs>
+        <filter id="f1">
+            <feGaussianBlur stdDeviation="20"/></filter>
+        <filter id="f2">
+            <feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <circle cx ="0" cy ="0" r="120" fill="red" filter="url(#f2)"/>
+    <circle cx ="-100" cy ="80" r="10" fill="red" filter="url(#f2)"/>
+    <circle cx ="120" cy ="-60" r="20" fill="red" filter="url(#f2)"/>
+    <circle cx ="-15" cy ="-115" r="30" fill="red" filter="url(#f2)"/>
+    <circle cx ="90" cy ="90" r="50" fill="red" filter="url(#f2)"/>
+    <polygon points="0, -120 50, -50 100, -20 50, 15 60, 80 0, 50 -60, 80 -50, 15 -100, -20 -50, -50" fill="darkred"/>
+    <circle cx ="0" cy ="0" r="50" fill="red" filter="url(#f1)"/>
+    <polygon points="0, -75 10, -10 75, -20 15, 5 50, 50 0, 15 -50, 50 -15, 5 -75, -20 -10, -10" fill="green"/>
+    <circle cx ="0" cy ="0" r="15" fill="darkgreen"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="100px"
+    height="100px"
+    viewBox="-100 -100 200 200">
+    <defs>
+        <filter id="f1">
+            <feGaussianBlur stdDeviation="20"/></filter>
+        <filter id="f2">
+            <feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <circle cx ="0" cy ="0" r="100" fill="darkred"/>
+    <circle cx ="0" cy ="0" r="75" fill="red" filter="url(#f1)"/>
+    <ellipse cx="0" cy="-80" rx="20" ry="5" fill="white" filter="url(#f2)"/>
+    <polygon points="0, -75 10, -10 75, -20 15, 5 50, 50 0, 15 -50, 50 -15, 5, -75, -20 -10, -10" fill="green"/>
+    <circle cx ="0" cy ="0" r="15" fill="darkgreen"/>
+</svg>
